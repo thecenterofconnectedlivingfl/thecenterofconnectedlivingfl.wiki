@@ -4,7 +4,7 @@ Well, signs of seeking [**Individual Therapy Services**](https://www.connectedli
 
 This article aims to highlight the reasons why you should seek therapy and also break down the bigger picture symptoms of mental distress.
 
-![alt](blob:https://www.evernote.com/17912f38-ab54-4823-8ea8-fe73b160ace6)
+![alt](https://thecenterofconnected.bcz.com/c/u/fN/ol/rDe-jq/V9qXgW-EBWLRl8XZx19PbatNGhIEWu5eIKXtPe83O4s/imgi_16_Meditation_01.jpg)
 
 **Should You See a Therapist?**
 

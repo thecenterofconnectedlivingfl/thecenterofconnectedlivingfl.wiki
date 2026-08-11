@@ -1,6 +1,6 @@
 _**This retreat can help you embark on a deeply transformative journey to combine the effects of ketamine with holistic practice like yoga, meditation, and mindfulness. In fact, you can also expect a deeper self-awareness and insight. By releasing your emotional and psychological blocks, you can find a new pathway for mental and emotional well-being. You will also experience a sense of clarity, peace, and renewal.**_
 
-![alt](https://lh3.googleusercontent.com/sitesv/AG8ngQWDfT9IChrOJgM6-RuNlzArSMi2u1OpfWIIe187Nw38vF6TqBrP2BiRRxTH7g1dxTPqsaelB6qUiNsKqobZMhZmgr9m_YRp7izQniSphMOWV8IRjkVXGCUscJeZT5e-rqGaIHDBx0MVcCUDSIJNpQ3qN14Igx-hJ7cRwja3X4FgDBKk4hFEiucKO3AJhMWW_XX_gDr9puoT9JKCzzGh4n8S5tVESwUBYM1J8MfQcCc=w1280)
+![alt](https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsg7l2b96gqgx1380e86m.jpg)
 
 [**Ketamine Retreat in Costa Rica**](https://www.connectedliving-fl.com/ketamine-assisted-retreats/ketamine-assisted-costa-rica-retreat/) is designed to support deep emotional healing and power transformation. The retreat is set against the serene backdrop of lush mountains and vibrant landscape. Well, the retreat offers an immersive experience, combined with ketamine therapy amidst the most beautiful healing environment on earth.
 
